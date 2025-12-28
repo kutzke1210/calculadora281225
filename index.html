@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input disabled id="input">
+    <br>
+    <button id="b" onclick="add('1')"><strong>1</strong></button>
+    <button id="b" onclick="add('2')"><strong>2</strong></button>
+    <button id="b" onclick="add('3')"><strong>3</strong></button>
+    <button id="b" onclick="add('4')"><strong>4</strong></button>
+    <br><br>
+    <button id="b" onclick="add('5')"><strong>5</strong></button>
+    <button id="b" onclick="add('6')"><strong>6</strong></button>
+    <button id="b" onclick="add('7')"><strong>7</strong></button>
+    <button id="b" onclick="add('8')"><strong>8</strong></button>
+    <br><br>
+    <button id="b" onclick="add('9')"><strong>9</strong></button>
+    <button id="b" onclick="add('0')"><strong>0</strong></button>
+    <button id="b" onclick="add('+')">➕</button>
+    <button id="b" onclick="add('-')">➖</button>
+    <br><br>
+    <button id="b" onclick="add('/')">➗</button>
+    <button id="b" onclick="add('*')">✖️</button>
+    <br><br>
+    <button id="calcularb" onclick="calc()"><strong>CALCULAR</strong></button>
+    <br><br>
+    <button onclick="limpar()" id="limpar"><strong>LIMPAR</strong></button>
+    <script>
+        function add(x){
+            input.value+=x;
+        }
+        function calc(){
+            input.value=eval(input.value)
+        }
+        function limpar(){
+            input.value=''
+        }
+    </script>
+    <h3>Desenvolvido por<br>Eduardo Kutzke</h3>
+</body>
+</html>

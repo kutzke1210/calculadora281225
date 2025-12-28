@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(255, 115, 0);
+}
+#b{
+    height: 40px;
+    width: 40px;
+    font-size: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+#calcularb{
+    height: 30px;
+    width: 130px;
+    font-size: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin: auto;
+}
+#input {
+    width: 195px;
+    height: 30px;
+    font-size: 20px;
+}
+#limpar{
+    height: 30px;
+    width: 100px;
+    font-size: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin: auto;
+}
